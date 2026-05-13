@@ -44,6 +44,9 @@ public class Pendice {
 		JLabel lblNewLabel = new JLabel("Hola");
 		lblNewLabel.setBounds(133, 107, 44, 12);
 		frame.getContentPane().add(lblNewLabel);
+		
+		JLabel lblNewLabel_1 = new JLabel("el bicho");
+		lblNewLabel_1.setBounds(61, 133, 44, 12);
+		frame.getContentPane().add(lblNewLabel_1);
 	}
-
 }
